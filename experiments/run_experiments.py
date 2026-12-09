@@ -37,7 +37,8 @@ def run_full_experimental_suite(
     sample_dir: str = "sample_images",
     output_dir: str = "experiments",
     ranks: list = None,
-    qualities: list = None
+    qualities: list = None,
+    as_grayscale: bool = True
 ) -> pd.DataFrame:
     """
     Execute full comparative benchmark across all sample images.
@@ -60,7 +61,7 @@ def run_full_experimental_suite(
     for img_path in image_paths:
         img_name = os.path.splitext(os.path.basename(img_path))[0]
         print(f"\nProcessing Image: {img_name}")
-        img_array, (H, W) = load_image(img_path, as_grayscale=True)
+        img_array, (H, W) = load_image( img_path, as_grayscale=as_grayscale)
         orig_f = img_array.astype(np.float64)
         max_rank = min(H, W)
 

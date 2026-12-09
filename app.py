@@ -5,6 +5,8 @@ Interactive Streamlit Application for Academic Demonstration,
 Laboratory Evaluation, and MCA Project Viva Defense.
 """
 
+#  python main.py --mode app
+
 import os
 import sys
 import io
@@ -14,6 +16,8 @@ import pandas as pd
 import streamlit as st
 import matplotlib.pyplot as plt
 from PIL import Image
+import streamlit as st
+
 
 # Ensure project root is in python path
 PROJECT_ROOT = os.path.abspath(os.path.dirname(__file__))
@@ -635,5 +639,5 @@ elif app_mode.startswith("6."):
         with st.expander(item["q"], expanded=True):
             st.markdown(item["a"])
 
-st.markdown("---")
-st.markdown("<div style='text-align: center; color: #888; font-size: 0.85rem;'>Master of Computer Applications (MCA) Project | Mathematical Image Compression Using SVD and DCT | Built with Python, NumPy, SciPy & Streamlit</div>", unsafe_allow_html=True)
+
+
